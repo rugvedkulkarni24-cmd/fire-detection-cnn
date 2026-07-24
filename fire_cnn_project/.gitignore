@@ -1,0 +1,20 @@
+# Secrets — never commit
+.env
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+env/
+
+# Dataset & trained model (too large for git; regenerate via scripts)
+dataset/
+model/*.keras
+model/alerts/
+model/training_history.png
+
+# OS / editor junk
+.DS_Store
+.vscode/
+.idea/
